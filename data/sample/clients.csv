@@ -1,16 +1,16 @@
-client_id,name,email,city,state,employer,role,risk_profile,kyc_status,onboarded_date
-C001,Michael Scott,michael.scott@dundermifflin.com,Scranton,PA,Dunder Mifflin,Regional Manager,Aggressive,Verified,2018-03-24
-C002,Jim Halpert,jim.halpert@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Moderate,Verified,2019-05-12
-C003,Pam Beesly,pam.beesly@dundermifflin.com,Scranton,PA,Dunder Mifflin,Office Admin,Conservative,Verified,2019-06-02
-C004,Dwight Schrute,dwight.schrute@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Aggressive,Verified,2018-04-01
-C005,Andy Bernard,andy.bernard@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Moderate,Verified,2020-02-14
-C006,Stanley Hudson,stanley.hudson@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Conservative,Verified,2017-11-09
-C007,Phyllis Vance,phyllis.vance@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Moderate,Verified,2018-08-21
-C008,Kevin Malone,kevin.malone@dundermifflin.com,Scranton,PA,Dunder Mifflin,Accounting,Aggressive,Verified,2020-09-30
-C009,Angela Martin,angela.martin@dundermifflin.com,Scranton,PA,Dunder Mifflin,Accounting,Conservative,Verified,2019-01-15
-C010,Oscar Martinez,oscar.martinez@dundermifflin.com,Scranton,PA,Dunder Mifflin,Accounting,Moderate,Verified,2018-07-19
-C011,Meredith Palmer,meredith.palmer@dundermifflin.com,Scranton,PA,Dunder Mifflin,Supplier Relations,Moderate,Verified,2019-10-04
-C012,Creed Bratton,creed.bratton@dundermifflin.com,Scranton,PA,Dunder Mifflin,Quality Assurance,Aggressive,Pending,2017-04-22
-C013,Toby Flenderson,toby.flenderson@dundermifflin.com,Scranton,PA,Dunder Mifflin,HR,Conservative,Verified,2019-12-01
-C014,Kelly Kapoor,kelly.kapoor@dundermifflin.com,Scranton,PA,Dunder Mifflin,Customer Service,Aggressive,Verified,2020-03-18
-C015,Ryan Howard,ryan.howard@dundermifflin.com,Scranton,PA,Dunder Mifflin,VP / Temp,Aggressive,Verified,2021-06-07
+client_id,name,age,city,state,occupation,employer,risk_profile,client_since
+1,Michael Scott,52,Scranton,PA,Regional Manager,Dunder Mifflin Paper Company,Moderate,2024-01-02
+2,Jim Halpert,40,Austin,TX,VP of Sales,Athena Paper Co.,Moderate-Aggressive,2024-01-02
+3,Dwight Schrute,46,Scranton,PA,Beet Farmer & Sales,Schrute Farms LLC,Aggressive,2024-01-02
+4,Pam Beesly-Halpert,39,Austin,TX,Graphic Designer,Athena Paper Co.,Conservative,2024-03-15
+5,Stanley Hudson,62,Scranton,PA,Sales Representative,Dunder Mifflin Paper Company,Conservative,2024-02-10
+6,Angela Martin,48,Scranton,PA,Senior Accountant,Dunder Mifflin Paper Company,Moderate-Conservative,2024-01-15
+7,Oscar Martinez,46,Scranton,PA,Accountant,Dunder Mifflin Paper Company,Moderate,2024-01-20
+8,Kevin Malone,44,Scranton,PA,Accountant,Dunder Mifflin Paper Company,Aggressive,2024-04-01
+9,Ryan Howard,36,New York,NY,Entrepreneur,WUPHF.com,Very Aggressive,2024-06-01
+10,Andy Bernard,42,Stamford,CT,Regional Director,Cornell Alumni Fund,Moderate,2024-05-15
+11,Darryl Philbin,44,Austin,TX,Logistics Manager,Athena Paper Co.,Moderate-Aggressive,2024-03-01
+12,Phyllis Vance,58,Scranton,PA,Sales Representative,Dunder Mifflin Paper Company,Conservative,2024-02-28
+13,Toby Flenderson,50,Scranton,PA,HR Representative,Dunder Mifflin Paper Company,Moderate-Conservative,2024-01-10
+14,Jan Levinson,49,New York,NY,Business Consultant,Levinson Consulting,Moderate-Aggressive,2024-04-20
+15,Holly Flax,47,Boulder,CO,HR Director,Rocky Mountain HR Services,Moderate,2024-07-01

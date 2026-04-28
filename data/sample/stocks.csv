@@ -1,26 +1,33 @@
-ticker,name,sector,industry,currency,exchange
-AAPL,Apple Inc.,Technology,Consumer Electronics,USD,NASDAQ
-MSFT,Microsoft Corp.,Technology,Software,USD,NASDAQ
-NVDA,NVIDIA Corp.,Technology,Semiconductors,USD,NASDAQ
-GOOGL,Alphabet Inc.,Communication Services,Internet,USD,NASDAQ
-AMZN,Amazon.com Inc.,Consumer Discretionary,E-Commerce,USD,NASDAQ
-JPM,JPMorgan Chase,Financials,Banks,USD,NYSE
-BAC,Bank of America,Financials,Banks,USD,NYSE
-WFC,Wells Fargo,Financials,Banks,USD,NYSE
-XOM,Exxon Mobil,Energy,Oil & Gas,USD,NYSE
-CVX,Chevron,Energy,Oil & Gas,USD,NYSE
-JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,USD,NYSE
-PFE,Pfizer,Health Care,Pharmaceuticals,USD,NYSE
-UNH,UnitedHealth Group,Health Care,Managed Care,USD,NYSE
-KO,Coca-Cola,Consumer Staples,Beverages,USD,NYSE
-PEP,PepsiCo,Consumer Staples,Beverages,USD,NASDAQ
-PG,Procter & Gamble,Consumer Staples,Household Products,USD,NYSE
-WMT,Walmart,Consumer Staples,Retail,USD,NYSE
-HD,Home Depot,Consumer Discretionary,Home Improvement,USD,NYSE
-DE,Deere & Co.,Industrials,Agriculture Machinery,USD,NYSE
-ADM,Archer-Daniels-Midland,Consumer Staples,Agriculture,USD,NYSE
-TLT,iShares 20+ Year Treasury,Fixed Income,Government Bonds,USD,NASDAQ
-AGG,iShares Core US Aggregate Bond,Fixed Income,Aggregate Bond,USD,NYSE
-VTI,Vanguard Total Stock Market,Equity ETF,Broad Market,USD,NYSE
-VXUS,Vanguard Total International Stock,Equity ETF,International,USD,NASDAQ
-ESGV,Vanguard ESG U.S. Stock,Equity ETF,ESG,USD,NYSE
+name,ticker,sector,expense_ratio,dividend_yield,asset_type
+Microsoft Corporation,MSFT,Information Technology,,0.007,Stock
+Apple Inc.,AAPL,Information Technology,,0.005,Stock
+NVIDIA Corporation,NVDA,Information Technology,,0.0003,Stock
+Alphabet Inc.,GOOG,Communication Services,,0.005,Stock
+Amazon.com Inc.,AMZN,Consumer Discretionary,,0.0,Stock
+Tesla Inc.,TSLA,Consumer Discretionary,,0.0,Stock
+Netflix Inc.,NFLX,Communication Services,,0.0,Stock
+Snowflake Inc.,SNOW,Information Technology,,0.0,Stock
+Costco Wholesale Corporation,COST,Consumer Staples,,0.005,Stock
+The Home Depot Inc.,HD,Consumer Discretionary,,0.024,Stock
+Walmart Inc.,WMT,Consumer Staples,,0.014,Stock
+The Coca-Cola Company,KO,Consumer Staples,,0.03,Stock
+Starbucks Corporation,SBUX,Consumer Discretionary,,0.025,Stock
+JPMorgan Chase & Co.,JPM,Financials,,0.022,Stock
+Goldman Sachs Group Inc.,GS,Financials,,0.024,Stock
+Blue Owl Capital Inc.,OWL,Financials,,0.035,Stock
+Simon Property Group Inc.,SPG,Real Estate,,0.048,Stock
+Realty Income Corporation,O,Real Estate,,0.052,Stock
+EPR Properties,EPR,Real Estate,,0.065,Stock
+Highwoods Properties Inc.,HIW,Real Estate,,0.058,Stock
+Patria Investments Limited,PAX,Financials,,0.06,Stock
+UnitedHealth Group Inc.,UNH,Health Care,,0.014,Stock
+Eli Lilly and Company,LLY,Health Care,,0.007,Stock
+Pfizer Inc.,PFE,Health Care,,0.056,Stock
+Vanguard S&P 500 ETF,VOO,ETF - Large Cap Blend,0.03,0.013,ETF
+Invesco QQQ Trust,QQQ,ETF - Large Cap Growth,0.2,0.006,ETF
+JPMorgan Equity Premium Income ETF,JEPI,ETF - Equity Income,0.35,0.072,ETF
+Vanguard Total Bond Market ETF,BND,ETF - Bond,0.03,0.034,ETF
+Schwab U.S. Dividend Equity ETF,SCHD,ETF - Dividend,0.06,0.035,ETF
+iShares Russell 2000 ETF,IWM,ETF - Small Cap Blend,0.19,0.013,ETF
+Vanguard Real Estate ETF,VNQ,ETF - Real Estate,0.12,0.037,ETF
+iShares MSCI Emerging Markets ETF,EEM,ETF - Emerging Markets,0.68,0.023,ETF
