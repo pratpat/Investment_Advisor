@@ -1,0 +1,26 @@
+ticker,name,sector,industry,currency,exchange
+AAPL,Apple Inc.,Technology,Consumer Electronics,USD,NASDAQ
+MSFT,Microsoft Corp.,Technology,Software,USD,NASDAQ
+NVDA,NVIDIA Corp.,Technology,Semiconductors,USD,NASDAQ
+GOOGL,Alphabet Inc.,Communication Services,Internet,USD,NASDAQ
+AMZN,Amazon.com Inc.,Consumer Discretionary,E-Commerce,USD,NASDAQ
+JPM,JPMorgan Chase,Financials,Banks,USD,NYSE
+BAC,Bank of America,Financials,Banks,USD,NYSE
+WFC,Wells Fargo,Financials,Banks,USD,NYSE
+XOM,Exxon Mobil,Energy,Oil & Gas,USD,NYSE
+CVX,Chevron,Energy,Oil & Gas,USD,NYSE
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,USD,NYSE
+PFE,Pfizer,Health Care,Pharmaceuticals,USD,NYSE
+UNH,UnitedHealth Group,Health Care,Managed Care,USD,NYSE
+KO,Coca-Cola,Consumer Staples,Beverages,USD,NYSE
+PEP,PepsiCo,Consumer Staples,Beverages,USD,NASDAQ
+PG,Procter & Gamble,Consumer Staples,Household Products,USD,NYSE
+WMT,Walmart,Consumer Staples,Retail,USD,NYSE
+HD,Home Depot,Consumer Discretionary,Home Improvement,USD,NYSE
+DE,Deere & Co.,Industrials,Agriculture Machinery,USD,NYSE
+ADM,Archer-Daniels-Midland,Consumer Staples,Agriculture,USD,NYSE
+TLT,iShares 20+ Year Treasury,Fixed Income,Government Bonds,USD,NASDAQ
+AGG,iShares Core US Aggregate Bond,Fixed Income,Aggregate Bond,USD,NYSE
+VTI,Vanguard Total Stock Market,Equity ETF,Broad Market,USD,NYSE
+VXUS,Vanguard Total International Stock,Equity ETF,International,USD,NASDAQ
+ESGV,Vanguard ESG U.S. Stock,Equity ETF,ESG,USD,NYSE

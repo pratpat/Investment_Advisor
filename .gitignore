@@ -1,0 +1,33 @@
+# Local / Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Build / dist
+dist/
+build/
+
+# Generated outputs
+out/
+*.pptx.tmp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# OS
+Thumbs.db

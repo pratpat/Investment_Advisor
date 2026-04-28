@@ -1,0 +1,16 @@
+client_id,name,email,city,state,employer,role,risk_profile,kyc_status,onboarded_date
+C001,Michael Scott,michael.scott@dundermifflin.com,Scranton,PA,Dunder Mifflin,Regional Manager,Aggressive,Verified,2018-03-24
+C002,Jim Halpert,jim.halpert@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Moderate,Verified,2019-05-12
+C003,Pam Beesly,pam.beesly@dundermifflin.com,Scranton,PA,Dunder Mifflin,Office Admin,Conservative,Verified,2019-06-02
+C004,Dwight Schrute,dwight.schrute@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Aggressive,Verified,2018-04-01
+C005,Andy Bernard,andy.bernard@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Moderate,Verified,2020-02-14
+C006,Stanley Hudson,stanley.hudson@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Conservative,Verified,2017-11-09
+C007,Phyllis Vance,phyllis.vance@dundermifflin.com,Scranton,PA,Dunder Mifflin,Sales,Moderate,Verified,2018-08-21
+C008,Kevin Malone,kevin.malone@dundermifflin.com,Scranton,PA,Dunder Mifflin,Accounting,Aggressive,Verified,2020-09-30
+C009,Angela Martin,angela.martin@dundermifflin.com,Scranton,PA,Dunder Mifflin,Accounting,Conservative,Verified,2019-01-15
+C010,Oscar Martinez,oscar.martinez@dundermifflin.com,Scranton,PA,Dunder Mifflin,Accounting,Moderate,Verified,2018-07-19
+C011,Meredith Palmer,meredith.palmer@dundermifflin.com,Scranton,PA,Dunder Mifflin,Supplier Relations,Moderate,Verified,2019-10-04
+C012,Creed Bratton,creed.bratton@dundermifflin.com,Scranton,PA,Dunder Mifflin,Quality Assurance,Aggressive,Pending,2017-04-22
+C013,Toby Flenderson,toby.flenderson@dundermifflin.com,Scranton,PA,Dunder Mifflin,HR,Conservative,Verified,2019-12-01
+C014,Kelly Kapoor,kelly.kapoor@dundermifflin.com,Scranton,PA,Dunder Mifflin,Customer Service,Aggressive,Verified,2020-03-18
+C015,Ryan Howard,ryan.howard@dundermifflin.com,Scranton,PA,Dunder Mifflin,VP / Temp,Aggressive,Verified,2021-06-07

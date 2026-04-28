@@ -1,0 +1,16 @@
+{
+  "name": "portfolio_data_agent",
+  "description": "Fabric Data Agent over the InvestmentAdvisorOntology semantic model. Use for any portfolio, holdings, transactions, dividends, or market history question.",
+  "endpoint": "https://api.fabric.microsoft.com/v1/workspaces/<workspace-id>/dataAgents/<agent-id>/query",
+  "auth": {
+    "type": "entra_id",
+    "scope": "https://api.fabric.microsoft.com/.default"
+  },
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "question": { "type": "string" }
+    },
+    "required": ["question"]
+  }
+}

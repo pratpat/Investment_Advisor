@@ -1,0 +1,10 @@
+name: portfolio-agent
+description: Answers questions about Jack's clients' portfolio composition, holdings, realized gains, and dividend income.
+model:
+  deployment: gpt-4.1
+  temperature: 0.1
+instructions_file: instructions.md
+tools:
+  - type: fabric_data_agent
+    name: portfolio_data_agent
+    config_file: tools/fabric_data_agent.tool.json

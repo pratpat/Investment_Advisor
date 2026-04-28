@@ -1,0 +1,10 @@
+name: presentation-generation-agent
+description: Generates client-ready PowerPoint reports from portfolio + research inputs.
+model:
+  deployment: gpt-4.1
+  temperature: 0.0
+instructions_file: instructions.md
+tools:
+  - type: function
+    name: generate_pptx
+    config_file: tools/generate_pptx.tool.json

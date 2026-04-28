@@ -1,0 +1,70 @@
+{
+  "name": "generate_pptx",
+  "description": "Generate a client portfolio recap PowerPoint deck.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "client_name":  { "type": "string" },
+      "advisor_name": { "type": "string", "default": "Jack" },
+      "as_of_date":   { "type": "string", "format": "date" },
+      "portfolio_summary": {
+        "type": "object",
+        "properties": {
+          "market_value":  { "type": "number" },
+          "ytd_return_pct":{ "type": "number" },
+          "dividend_income_ytd": { "type": "number" },
+          "top_holdings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ticker":   { "type": "string" },
+                "name":     { "type": "string" },
+                "weight":   { "type": "number" },
+                "market_value": { "type": "number" }
+              }
+            }
+          },
+          "sector_exposure": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "sector": { "type": "string" },
+                "weight": { "type": "number" }
+              }
+            }
+          }
+        }
+      },
+      "research_notes": {
+        "type": "object",
+        "properties": {
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "headline": { "type": "string" },
+                "impact":   { "type": "string" },
+                "source":   { "type": "string" }
+              }
+            }
+          },
+          "next_steps": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "required": ["client_name", "as_of_date", "portfolio_summary"]
+  },
+  "returns": {
+    "type": "object",
+    "properties": {
+      "pptx_url": { "type": "string" },
+      "summary":  { "type": "string" }
+    }
+  }
+}

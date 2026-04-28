@@ -1,0 +1,13 @@
+name: investment-research-agent
+description: Risk analysis based on current events and real-time market data, with citations.
+model:
+  deployment: gpt-4.1
+  temperature: 0.2
+instructions_file: instructions.md
+tools:
+  - type: bing_grounding
+    name: bing_search
+    config:
+      market: en-US
+      freshness: Day
+      count: 8

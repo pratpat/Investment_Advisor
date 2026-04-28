@@ -1,0 +1,16 @@
+portfolio_id,client_id,name,inception_date,base_currency
+P001,C001,Scott Aggressive Growth,2018-04-01,USD
+P002,C002,Halpert Long-Term Index,2019-06-01,USD
+P003,C003,Beesly College Fund,2019-07-01,USD
+P004,C004,Schrute Agri & Commodities,2018-05-01,USD
+P005,C005,Bernard ESG Balanced,2020-03-01,USD
+P006,C006,Hudson Pre-Retirement Income,2017-12-01,USD
+P007,C007,Vance Balanced 60/40,2018-09-01,USD
+P008,C008,Malone Speculative,2020-10-01,USD
+P009,C009,Martin Defensive Health,2019-02-01,USD
+P010,C010,Martinez Global Equity,2018-08-01,USD
+P011,C011,Palmer Consumer Staples,2019-11-01,USD
+P012,C012,Bratton Mystery Box,2017-05-01,USD
+P013,C013,Flenderson Bond Ladder,2020-01-01,USD
+P014,C014,Kapoor Consumer & Retail,2020-04-01,USD
+P015,C015,Howard Tech Growth,2021-07-01,USD

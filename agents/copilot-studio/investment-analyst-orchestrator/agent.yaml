@@ -1,0 +1,37 @@
+name: investment-analyst-orchestrator
+description: Multi-agent Copilot Studio orchestrator for investment advisor Jack.
+channels:
+  - microsoft_teams
+  - m365_copilot
+orchestration: generative
+knowledge:
+  - type: sharepoint
+    sources:
+      - https://contoso.sharepoint.com/sites/InvestmentResearch
+      - https://contoso.sharepoint.com/sites/ClientIPS
+      - https://contoso.sharepoint.com/sites/Compliance
+    citations: true
+connected_agents:
+  - name: Portfolio Agent
+    type: azure_ai_foundry
+    description: Use for portfolio composition, holdings, realized gains, dividend income.
+    project_endpoint: <foundry-project-endpoint>
+    agent_id: <portfolio-agent-id>
+  - name: Investment Research Agent
+    type: azure_ai_foundry
+    description: Use for current events, news, real-time market data, and event-driven risk.
+    project_endpoint: <foundry-project-endpoint>
+    agent_id: <investment-research-agent-id>
+  - name: Presentation Generation Agent
+    type: azure_ai_foundry
+    description: Use to generate PowerPoint client recap decks.
+    project_endpoint: <foundry-project-endpoint>
+    agent_id: <presentation-generation-agent-id>
+actions:
+  - name: send_email
+    type: outlook
+    operation: SendEmailV2
+  - name: upload_to_sharepoint
+    type: sharepoint
+    operation: CreateFile
+instructions_file: instructions.md

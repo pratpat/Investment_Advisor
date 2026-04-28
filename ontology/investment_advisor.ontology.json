@@ -1,0 +1,41 @@
+{
+  "name": "InvestmentAdvisorOntology",
+  "description": "Semantic model over the Investment Advisor Lakehouse — clients, portfolios, holdings, transactions, stocks, market history, dividends.",
+  "entities": [
+    { "name": "Client",         "table": "clients",         "key": "client_id",
+      "synonyms": ["investor", "customer", "account holder"] },
+    { "name": "Portfolio",      "table": "portfolios",      "key": "portfolio_id",
+      "synonyms": ["account", "book"] },
+    { "name": "Holding",        "table": "holdings",        "key": "holding_id",
+      "synonyms": ["position"] },
+    { "name": "Transaction",    "table": "transactions",    "key": "txn_id",
+      "synonyms": ["trade", "order", "execution"] },
+    { "name": "Stock",          "table": "stocks",          "key": "ticker",
+      "synonyms": ["security", "ticker", "instrument"] },
+    { "name": "MarketHistory",  "table": "market_history",  "key": ["ticker", "trade_date"] },
+    { "name": "Dividend",       "table": "dividends",       "key": ["ticker", "ex_date"] }
+  ],
+  "relationships": [
+    { "from": "Client",       "to": "Portfolio",      "verb": "have",         "cardinality": "1:N",
+      "from_key": "client_id",   "to_key": "client_id" },
+    { "from": "Portfolio",    "to": "Holding",        "verb": "consists_of",  "cardinality": "1:N",
+      "from_key": "portfolio_id","to_key": "portfolio_id" },
+    { "from": "Portfolio",    "to": "Transaction",    "verb": "consists_of",  "cardinality": "1:N",
+      "from_key": "portfolio_id","to_key": "portfolio_id" },
+    { "from": "Transaction",  "to": "Stock",          "verb": "contain",      "cardinality": "N:1",
+      "from_key": "ticker",      "to_key": "ticker" },
+    { "from": "Holding",      "to": "Stock",          "verb": "references",   "cardinality": "N:1",
+      "from_key": "ticker",      "to_key": "ticker" },
+    { "from": "Stock",        "to": "MarketHistory",  "verb": "has",          "cardinality": "1:N",
+      "from_key": "ticker",      "to_key": "ticker" },
+    { "from": "Stock",        "to": "Dividend",       "verb": "contains",     "cardinality": "1:N",
+      "from_key": "ticker",      "to_key": "ticker" }
+  ],
+  "measures": [
+    { "name": "Market Value",        "expression": "SUMX(Holding, Holding.quantity * RELATED(MarketHistory[close]))" },
+    { "name": "Unrealized PnL",      "expression": "SUMX(Holding, (RELATED(MarketHistory[close]) - Holding.avg_cost) * Holding.quantity)" },
+    { "name": "Realized Gain YTD",   "expression": "CALCULATE(SUMX(FILTER(Transaction, Transaction.type = 'SELL'), (Transaction.price - RELATED(Holding[avg_cost])) * Transaction.quantity), DATESYTD(Transaction[txn_date]))" },
+    { "name": "Dividend Income YTD", "expression": "CALCULATE(SUMX(Dividend, Dividend.amount_per_share * RELATED(Holding[quantity])), DATESYTD(Dividend[pay_date]))" },
+    { "name": "Sector Exposure",     "expression": "SUMMARIZE(Holding, Stock.sector, \"MV\", [Market Value])" }
+  ]
+}
