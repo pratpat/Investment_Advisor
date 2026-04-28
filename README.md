@@ -29,6 +29,113 @@ The demo is composed of four building blocks:
 
 ---
 
+## Fabric Data Set
+
+The Fabric Lakehouse `InvestmentAdvisorLH` is loaded with **8 tables** sourced from the CSVs in [`data/sample/`](data/sample/):
+
+| Table | Rows (sample) | Description |
+|---|---|---|
+| `clients` | 15 | Investor master (name, age, city, occupation, risk profile) |
+| `portfolios` | 15 | One brokerage portfolio per client |
+| `holdings` | ~150 | Current positions with market value & unrealized P&L |
+| `transactions` | ~500 | Buy / sell history since portfolio inception |
+| `stocks` | 25 | Security master (sector, asset type, dividend yield) |
+| `market_history` | ~13k | Daily OHLCV per ticker |
+| `dividends` | ~400 | Dividend events per portfolio + ticker |
+| `benchmarks` | ~600 | Daily S&P 500 and NASDAQ closes for relative performance |
+
+### Ontology (relationships)
+
+```mermaid
+erDiagram
+    CLIENTS ||--o{ PORTFOLIOS : "have"
+    PORTFOLIOS ||--o{ HOLDINGS : "consist of"
+    PORTFOLIOS ||--o{ TRANSACTIONS : "consist of"
+    PORTFOLIOS ||--o{ DIVIDENDS : "receive"
+    STOCKS ||--o{ HOLDINGS : "referenced by"
+    STOCKS ||--o{ TRANSACTIONS : "traded in"
+    STOCKS ||--o{ MARKET_HISTORY : "has"
+    STOCKS ||--o{ DIVIDENDS : "pays"
+    BENCHMARKS ||..|| MARKET_HISTORY : "compared to"
+
+    CLIENTS {
+        int client_id PK
+        string name
+        int age
+        string city
+        string state
+        string occupation
+        string employer
+        string risk_profile
+        date client_since
+    }
+    PORTFOLIOS {
+        int portfolio_id PK
+        int client_id FK
+        string portfolio_name
+        string portfolio_type
+        date created_date
+        string status
+        string risk_profile
+    }
+    HOLDINGS {
+        int portfolio_id FK
+        string ticker FK
+        float shares
+        float avg_cost_basis
+        float current_price
+        float market_value
+        float unrealized_gain
+        float unrealized_gain_pct
+        date last_updated
+    }
+    TRANSACTIONS {
+        int portfolio_id FK
+        date date
+        string ticker FK
+        string action
+        float shares
+        float price
+        float cost_basis
+        string gain_type
+    }
+    STOCKS {
+        string ticker PK
+        string name
+        string sector
+        float expense_ratio
+        float dividend_yield
+        string asset_type
+    }
+    MARKET_HISTORY {
+        string ticker FK
+        date date
+        float open
+        float high
+        float low
+        float close
+        bigint volume
+    }
+    DIVIDENDS {
+        int portfolio_id FK
+        string ticker FK
+        date ex_date
+        date pay_date
+        float dividend_per_share
+        float shares_held
+        float total_dividend
+    }
+    BENCHMARKS {
+        date date PK
+        float sp500_close
+        float nasdaq_close
+    }
+```
+
+> See [docs/images/ontology.md](docs/images/ontology.md) for the standalone diagram and [docs/03-ontology.md](docs/03-ontology.md) for measures and synonyms.
+
+---
+
 ## Repo Layout
 
 ```
